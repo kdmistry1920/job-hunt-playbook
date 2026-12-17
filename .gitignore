@@ -9,3 +9,6 @@ my-*.md
 
 # Keep the blank template in the repo (my-*.md above matches it on Windows/Mac)
 !MY-PROFILE.template.md
+
+# Packaged skill is published as a release asset, not committed
+*.skill

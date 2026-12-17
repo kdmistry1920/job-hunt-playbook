@@ -46,7 +46,7 @@ Every day Claude starts from your inbox, updates the tracker, chases live leads,
 
 Then each day: "check mails and update the tracker", "find more jobs", or paste a job link and ask for help applying.
 
-**Prefer a skill?** Download [`skill/job-hunt.skill`](skill/job-hunt.skill) and upload it as a skill in Claude, if your plan supports skills (see [Claude's help on Skills](https://support.claude.com)). Then just say "start my job hunt".
+**Prefer a skill?** Download [`job-hunt.skill`](https://github.com/kdmistry1920/job-hunt-playbook/releases/latest/download/job-hunt.skill) from the [latest release](https://github.com/kdmistry1920/job-hunt-playbook/releases/latest) and upload it as a skill in Claude, if your plan supports skills (see [Claude's help on Skills](https://support.claude.com)). Then just say "start my job hunt".
 
 ## Principles
 
@@ -62,4 +62,4 @@ Found a better prompt, a new job site trick or a mistake? See [`CONTRIBUTING.md`
 
 ## License
 
-[CC BY 4.0](LICENSE): free to use, share and adapt with credit.
+© 2026 Kashyap Mistry. Licensed under [CC BY 4.0](LICENSE): free to use, share and adapt with credit.

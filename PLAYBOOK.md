@@ -6,53 +6,19 @@ A reusable workflow for running a disciplined, honest job search with Claude as 
 
 Give this whole file to Claude at the start of your job hunt and ask it to follow it as standing instructions. It describes a workflow that has been run successfully across hundreds of applications: Claude finds jobs, checks fit, helps you apply, drafts outreach, keeps a tracker, and preps you for interviews.
 
-1. Fill in the **Candidate profile** section with your own details (or paste them into the chat).
-2. Connect the tools listed under **Setup**.
-3. Paste the prompt from [`starter-prompt.md`](starter-prompt.md) into a new Claude chat.
+1. Copy [`MY-PROFILE.template.md`](MY-PROFILE.template.md) to `MY-PROFILE.md` and fill it in.
+2. Connect the tools in [`SETUP.md`](SETUP.md).
+3. Paste the prompt from [`starter-prompt.md`](starter-prompt.md) into a new Claude chat, with your CV, this file and `MY-PROFILE.md` attached.
 4. Each day, say things like "check mails and update the tracker", "find more jobs", or paste a job link and say "check this and give me answers to the questions".
 
 ## Setup
 
-The workflow needs email access, a tracker, and a browser Claude can drive. Connect these before you start. Step-by-step instructions with links, plus the automations Claude can run, are in [`SETUP.md`](SETUP.md).
-
-| Tool | What Claude uses it for | Must-have? |
-| --- | --- | --- |
-| Gmail connector | Read confirmations, rejections and HR replies; create email drafts with the CV attached | Yes |
-| Google Sheets connector (or a Claude Sheet) | The application tracker, updated after every check | Yes |
-| Claude in Chrome extension | Open job pages, read descriptions, fill forms, click Apply, read job sites with your own sign-ins | Yes |
-| Indeed connector | Quick job searches and job details | Nice to have |
-| Claude memory | Remember your profile, CVs and standing rules across chats | Nice to have |
-| Web search | Company research, recruiter lookup, salary bands | Usually on by default |
-
-Also keep ready:
-
-- **Your CV as a PDF**, uploaded to the chat once so Claude can attach it to drafts and upload it to forms. Optionally a second CV for a different track.
-- **Accounts on the job sites** you use, already signed in on Chrome: LinkedIn, Naukri, Indeed, Wellfound, Hirist, foundit, Instahyre, Cutshort.
-- **A GitHub or portfolio link** to any project you can show. Many forms ask for one.
+The workflow needs Gmail, a tracker sheet and Claude in Chrome, plus your CV as a PDF and job-site accounts already signed in.
+Step-by-step instructions with links, plus the automations Claude can run, are in [`SETUP.md`](SETUP.md).
 
 ## Candidate profile
 
-Claude answers screener questions and writes notes from this profile, so make it complete and honest. Replace every bracket.
-
-| Field | Your answer |
-| --- | --- |
-| Name, city, phone, email | [Name], [City], [+91 …], [email] |
-| LinkedIn / GitHub / portfolio | [links] |
-| Current role and company | [Job title] at [Company], since [Month Year] |
-| Total experience | [X years] |
-| Target roles | [the 3–4 job titles you're targeting] |
-| Second track (optional) | [another role you'd accept] |
-| Preferred locations | [Remote, City A, City B …] |
-| Current CTC | [X LPA] |
-| Expected CTC | [default for metros], [default for home city / startups], "negotiable" yes/no |
-| Notice period / last working day | [e.g. immediate joiner, or relieved on DD Mon YYYY] |
-| Offer in hand? | [yes/no; never state the amount unless you decide to] |
-| Skills with honest years | [Tool – years], e.g. Tool A – 3, Tool B – 1, Tool C – basic |
-| Skills you do NOT have | [tools, methods or certifications you haven't used] |
-| Education | [Degree, university, year, score if asked] |
-| Deal-breakers | [e.g. no 6-day weeks, no bonds, minimum CTC] |
-
-The "skills you do NOT have" line matters as much as the rest: it stops Claude from claiming them and lets it flag gaps in each job.
+Claude answers screener questions, writes notes and tailors your CV from your filled-in [`MY-PROFILE.template.md`](MY-PROFILE.template.md) (saved as `MY-PROFILE.md`), including the "skills I do NOT have" list that stops it claiming them.
 
 ## Ground rules
 
@@ -161,13 +127,7 @@ One strong master CV covers most applications; tailor only for roles you really 
 - **Tailored CV for a target job:** reorder the headline, summary and skills so the job's key words appear first, using only true experience. Ask Claude to run an ATS check (keywords present, one page, readable text).
 - **Never add** a tool or method from the job description that the candidate hasn't used. If the gap keeps blocking good jobs, learn it for real and build a small project, then add it.
 - **Numbers sell:** items delivered, clients or users served, time or money saved (e.g. "cut a 2-day process to 3 hours").
-- **Job-site profiles** should match the CV: title, years, skills with years, notice period, and a short bio. Recruiters filter on these fields.
-
-Short bio template (≈300 characters):
-
-```
-[Role] with [X] years in [your area]. Hands-on with [Tool A], [Tool B] and [Tool C]; built [project]. [One honest strength]. Available to join [immediately / from date].
-```
+- **Job-site profiles** should match the CV: title, years, skills with years, notice period, and a short bio (template in section 6 of [`MY-PROFILE.template.md`](MY-PROFILE.template.md)). Recruiters filter on these fields.
 
 ## Outreach and follow-ups
 
