@@ -10,6 +10,7 @@ Claude finds fresh jobs, checks fit, helps you apply, drafts outreach, keeps an 
 | --- | --- |
 | [`PLAYBOOK.md`](PLAYBOOK.md) | The full playbook: setup, ground rules, daily workflow, fit checks, applying, CV tips, outreach templates, tracker, interview prep, lessons learned |
 | [`starter-prompt.md`](starter-prompt.md) | The prompt to paste into a new Claude chat |
+| [`CV-TAILORING.md`](CV-TAILORING.md) | How to tailor one honest master CV to a specific job: step-by-step method, bullet formula, ATS-safe formatting, checklist and a ready-to-paste prompt |
 | [`tracker-template.csv`](tracker-template.csv) | Tracker columns, ready to import into Google Sheets |
 
 ## Quick start
