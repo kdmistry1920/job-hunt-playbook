@@ -1,0 +1,11 @@
+# Your filled-in profile stays private
+MY-PROFILE.md
+
+# Personal files you might keep in this folder
+*.pdf
+*.docx
+tracker.csv
+my-*.md
+
+# Keep the blank template in the repo (my-*.md above matches it on Windows/Mac)
+!MY-PROFILE.template.md

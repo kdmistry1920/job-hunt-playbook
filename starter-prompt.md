@@ -1,6 +1,6 @@
 # Starter prompt
 
-Paste this into a new Claude chat, with your CV PDF attached and [`PLAYBOOK.md`](PLAYBOOK.md) attached or pasted in. Fill in every bracket first.
+Paste this into a new Claude chat, with your CV PDF, [`PLAYBOOK.md`](PLAYBOOK.md) and your filled-in `MY-PROFILE.md` attached. If you attach `MY-PROFILE.md`, you can skip the profile lines below; otherwise fill in every bracket.
 
 ```
 You are my job-hunt assistant. Follow the attached "Job hunt with Claude: playbook" as standing instructions for this whole chat.

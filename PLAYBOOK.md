@@ -13,7 +13,7 @@ Give this whole file to Claude at the start of your job hunt and ask it to follo
 
 ## Setup
 
-The workflow needs email access, a tracker, and a browser Claude can drive. Connect these before you start.
+The workflow needs email access, a tracker, and a browser Claude can drive. Connect these before you start. Step-by-step instructions with links, plus the automations Claude can run, are in [`SETUP.md`](SETUP.md).
 
 | Tool | What Claude uses it for | Must-have? |
 | --- | --- | --- |
@@ -155,7 +155,7 @@ Claude can drive most job sites through Chrome; where a site blocks automation, 
 
 ## Resume tailoring
 
-One strong master CV covers most applications; tailor only for roles you really want.
+One strong master CV covers most applications; tailor only for roles you really want. The full step-by-step guide and a ready-to-paste prompt are in [`CV-TAILORING.md`](CV-TAILORING.md).
 
 - **Master CVs:** one per track (e.g. your main role and a second role you'd accept). One page if under 5 years of experience. ATS-safe: no tables, no columns, no images, standard headings.
 - **Tailored CV for a target job:** reorder the headline, summary and skills so the job's key words appear first, using only true experience. Ask Claude to run an ATS check (keywords present, one page, readable text).
